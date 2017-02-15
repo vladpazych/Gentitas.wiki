@@ -4,6 +4,7 @@
 - [Config](https://github.com/vladpazych/Gentitas/wiki/Config)
 - [Declarations](https://github.com/vladpazych/Gentitas/wiki/Declarations)
 - [Templates](https://github.com/vladpazych/Gentitas/wiki/Templates)
+- [Sugar](https://github.com/vladpazych/Gentitas/wiki/Sugar)
 
 ### Examples
 - [Create components](https://github.com/vladpazych/Gentitas/wiki/Create-components)
