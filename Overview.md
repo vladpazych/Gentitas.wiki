@@ -32,3 +32,12 @@ Bases or partial classes:
 - Systems (partial)
 - Classes (partial)
 - Views (base)
+
+
+### Things
+Things are classes and functions to construct them.
+
+Check out `./project/lib/things/component` for example.
+
+It has interface, class and function that creates class, adds it to `map` and return interface.
+
