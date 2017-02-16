@@ -1,12 +1,16 @@
 ### Introduction
 - [Install](https://github.com/vladpazych/Gentitas/wiki/Install)
 - [Overview](https://github.com/vladpazych/Gentitas/wiki/Overview)
-- [Config](https://github.com/vladpazych/Gentitas/wiki/Config)
 - [Declarations](https://github.com/vladpazych/Gentitas/wiki/Declarations)
 - [Templates](https://github.com/vladpazych/Gentitas/wiki/Templates)
-- [Sugar](https://github.com/vladpazych/Gentitas/wiki/Sugar)
+- [Config](https://github.com/vladpazych/Gentitas/wiki/Config)
+- [Syntax Sugar](https://github.com/vladpazych/Gentitas/wiki/Sugar)
+- [Generated HTML API Reference](https://github.com/vladpazych/Gentitas/wiki/Generated-API-Reference)
 
 ### Examples
-- [Create components](https://github.com/vladpazych/Gentitas/wiki/Create-components)
-- [Create systems](https://github.com/vladpazych/Gentitas/wiki/Create-systems)
-- [Create views](https://github.com/vladpazych/Gentitas/wiki/Create-views)
+- [Create Contexts](https://github.com/vladpazych/Gentitas/wiki/Create-Contexts)
+- [Create Components](https://github.com/vladpazych/Gentitas/wiki/Create-Components)
+- [Create Systems](https://github.com/vladpazych/Gentitas/wiki/Create-Systems)
+- [Create Views](https://github.com/vladpazych/Gentitas/wiki/Create-Views)
+- [Create Classes](https://github.com/vladpazych/Gentitas/wiki/Create-Classes)
+- [Create Interfaces](https://github.com/vladpazych/Gentitas/wiki/Create-Interfaces)
