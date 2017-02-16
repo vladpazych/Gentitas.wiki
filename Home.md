@@ -4,7 +4,7 @@
 - [Declarations](https://github.com/vladpazych/Gentitas/wiki/Declarations)
 - [Templates](https://github.com/vladpazych/Gentitas/wiki/Templates)
 - [Config](https://github.com/vladpazych/Gentitas/wiki/Config)
-- [Syntax Sugar](https://github.com/vladpazych/Gentitas/wiki/Sugar)
+- [Syntax Sugar](https://github.com/vladpazych/Gentitas/wiki/Syntax-Sugar)
 - [Generated HTML API Reference](https://github.com/vladpazych/Gentitas/wiki/Generated-API-Reference)
 
 ### Examples
