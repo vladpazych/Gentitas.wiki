@@ -1,5 +1,5 @@
 ### Introduction
-- [Install](https://github.com/vladpazych/Gentitas/wiki/Install)
+- [Install and run](https://github.com/vladpazych/Gentitas/wiki/Install-and-run)
 - [Overview](https://github.com/vladpazych/Gentitas/wiki/Overview)
 - [Declarations](https://github.com/vladpazych/Gentitas/wiki/Declarations)
 - [Templates](https://github.com/vladpazych/Gentitas/wiki/Templates)
