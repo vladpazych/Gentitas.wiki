@@ -11,6 +11,7 @@
 - [Create Contexts](https://github.com/vladpazych/Gentitas/wiki/Create-Contexts)
 - [Create Components](https://github.com/vladpazych/Gentitas/wiki/Create-Components)
 - [Create Systems](https://github.com/vladpazych/Gentitas/wiki/Create-Systems)
+- [Create Chains](https://github.com/vladpazych/Gentitas/wiki/Create-Chains)
 - [Create Views](https://github.com/vladpazych/Gentitas/wiki/Create-Views)
 - [Create Classes](https://github.com/vladpazych/Gentitas/wiki/Create-Classes)
 - [Create Interfaces](https://github.com/vladpazych/Gentitas/wiki/Create-Interfaces)
