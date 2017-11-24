@@ -1,3 +1,5 @@
+### This Wiki is for legacy Gentitas. New Wiki is in development.
+
 ### Introduction
 - [Install and run](https://github.com/vladpazych/Gentitas/wiki/Install-and-run)
 - [Overview](https://github.com/vladpazych/Gentitas/wiki/Overview)
